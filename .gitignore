@@ -1,0 +1,21 @@
+# Ignore environment file with secret token
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment folders (if any)
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Optional: compiled files
+*.exe
+*.dll
